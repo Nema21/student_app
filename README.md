@@ -1,5 +1,25 @@
 # StudentApp
 
+## Description
+A basic Angular application demonstrating components, routing, TypeScript types, and forms.
+
+## Technologies Used
+- Angular 17
+- TypeScript 5
+- Node.js 18
+- Git & GitHub
+
+## How to Run Locally
+1. Clone the repository
+2. Run `npm install`
+3. Run `ng serve`
+4. Navigate to `http://localhost:4200`
+
+## Screenshots
+- Home Page
+- Profile Page
+- Registration Form
+
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.19.
 
 ## Development server
