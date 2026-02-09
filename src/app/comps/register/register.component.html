@@ -1,1 +1,25 @@
-<p>register works!</p>
+<h2>Registration Form</h2>
+
+<form (ngSubmit)="onSubmit()">
+  <input type="text" placeholder="First Name" [(ngModel)]="user.firstName" name="firstName">
+  <input type="text" placeholder="Last Name" [(ngModel)]="user.lastName" name="lastName">
+  <input type="text" placeholder="Username" [(ngModel)]="user.username" name="username">
+  <input type="email" placeholder="Email" [(ngModel)]="user.email" name="email">
+  <input type="password" placeholder="Password" [(ngModel)]="user.password" name="password">
+  <input type="number" placeholder="Age" [(ngModel)]="user.age" name="age">
+  <input type="date" [(ngModel)]="user.dob" name="dob">
+
+  <label>
+    <input type="radio" name="accountType" value="Student" [(ngModel)]="user.accountType"> Student
+  </label>
+  <label>
+    <input type="radio" name="accountType" value="Admin" [(ngModel)]="user.accountType"> Employee
+  </label>
+
+  <label>
+    <input type="checkbox" [(ngModel)]="user.terms" name="terms">
+    Agree to terms
+  </label>
+
+  <button type="submit">Submit</button>
+</form>
