@@ -9,11 +9,17 @@
   <input type="number" placeholder="Age" [(ngModel)]="user.age" name="age">
   <input type="date" [(ngModel)]="user.dob" name="dob">
 
+  <select [(ngModel)]="user.gender" name="gender">
+    <option value="">Select Gender</option>
+    <option value="USA">Male</option>
+    <option value="Canada">Female</option>
+  </select>
+
   <label>
     <input type="radio" name="accountType" value="Student" [(ngModel)]="user.accountType"> Student
   </label>
   <label>
-    <input type="radio" name="accountType" value="Admin" [(ngModel)]="user.accountType"> Employee
+    <input type="radio" name="accountType" value="Admin" [(ngModel)]="user.accountType"> Emloyee
   </label>
 
   <label>

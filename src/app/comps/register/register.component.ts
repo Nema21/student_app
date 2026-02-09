@@ -16,6 +16,7 @@ export class RegisterComponent {
     password: '',
     age: null,
     dob: '',
+    gender: '',
     accountType: '',
     terms: false
   };
